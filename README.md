@@ -12,8 +12,15 @@ The key finding: In many cases, the first few tokens contain sufficient discrimi
 
 <img width="1876" height="547" alt="Screenshot 2025-12-20 143947" src="https://github.com/user-attachments/assets/7b6758c8-c4d0-4335-9bd1-aa4b8a202cef" />
 
+<img width="1899" height="1070" alt="Screenshot 2025-12-20 143833" src="https://github.com/user-attachments/assets/9ba8aff0-b746-4a3d-8f58-d2416a2ae48f" />
 
+<img width="1902" height="595" alt="Screenshot 2025-12-20 143846" src="https://github.com/user-attachments/assets/e4250373-bfeb-49f2-8617-8b10c4d6acf0" />
 
+<img width="1873" height="820" alt="Screenshot 2025-12-20 143909" src="https://github.com/user-attachments/assets/9d862ec7-50f1-4e1c-81d4-211504e13ccf" />
+
+<img width="1713" height="1059" alt="Screenshot 2025-12-20 143923" src="https://github.com/user-attachments/assets/8ca210b5-f568-41ff-8a13-1b25bc4e2711" />
+
+<img width="1860" height="774" alt="Screenshot 2025-12-20 143932" src="https://github.com/user-attachments/assets/323697e1-b200-4200-92b9-c16fb20b7c16" />
 
 
 ## Features
