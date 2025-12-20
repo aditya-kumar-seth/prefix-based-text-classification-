@@ -10,6 +10,12 @@ This application compares the performance of traditional ML classifiers when tra
 
 The key finding: In many cases, the first few tokens contain sufficient discriminative information for accurate classification, potentially enabling significant computational savings.
 
+<img width="1876" height="547" alt="Screenshot 2025-12-20 143947" src="https://github.com/user-attachments/assets/7b6758c8-c4d0-4335-9bd1-aa4b8a202cef" />
+
+
+
+
+
 ## Features
 
 - **Multiple Datasets**: IMDb Movie Reviews (sentiment) and News Category Dataset (multi-class)
